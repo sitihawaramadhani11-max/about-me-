@@ -1,251 +1,147 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Siti Hawa Ramadani">
-    <title>Biodata | Siti Hawa Ramadani</title>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
-      rel="stylesheet"
-    >
-    <link rel="stylesheet" href="css/style.css">
-  </head>
-  <body id="biodata">
-    <a class="skip-link" href="#main">Skip to main content</a>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Siti Hawa Ramadhani">
+  <meta name="description" content="Biodata page of Siti Hawa Ramadhani's personal website">
+  <title>Biodata | About Me - Hawa</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Playfair+Display|Poppins">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
 
-    <!-- HEADER: logo, menu, search -->
-    <header class="site-header">
-      <div class="header-inner">
-        <a class="logo" href="index.html">Hawa &#128150;</a>
-        <nav aria-label="Main menu">
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="biodata.html" class="active">Biodata</a></li>
-            <li><a href="education.html">Education</a></li>
-            <li><a href="experience.html">Experience</a></li>
-            <li><a href="family.html">Family</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="media.html">Media</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li><a href="reflection.html">Reflection</a></li>
-            <li><a href="sitemap.html">Site Map</a></li>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <!-- Accessibility tools and digital clock -->
+  <div class="tools w3-container w3-padding-small w3-center w3-small">
+    <span id="clock"></span> &nbsp;
+    <button onclick="changeText(10)">A+ Bigger text</button>
+    <button onclick="changeText(-10)">A- Smaller text</button>
+    <button onclick="toggleMode('contrast')">High contrast</button>
+    <button onclick="toggleMode('text-only')">Text only</button>
+    <a href="links.html#support">Support software</a>
+  </div>
+
+  <!-- Navigation menu -->
+  <nav class="menu w3-bar w3-center">
+    <button class="w3-bar-item w3-button w3-hide-large" onclick="toggleMenu()">&#9776; Menu</button>
+    <a href="index.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Home</a>
+    <a href="biodata.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium active">Biodata</a>
+    <a href="education.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Education</a>
+    <a href="experience.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Experience</a>
+    <a href="family.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Family</a>
+    <a href="gallery.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Gallery</a>
+    <a href="multimedia.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Multimedia</a>
+    <a href="links.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Links</a>
+    <a href="sitemap.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Site Map</a>
+    <a href="search.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Search</a>
+    <div id="smallMenu" class="w3-bar-block w3-hide w3-hide-large">
+      <a href="index.html" class="w3-bar-item w3-button">Home</a>
+      <a href="biodata.html" class="w3-bar-item w3-button active">Biodata</a>
+      <a href="education.html" class="w3-bar-item w3-button">Education</a>
+      <a href="experience.html" class="w3-bar-item w3-button">Experience</a>
+      <a href="family.html" class="w3-bar-item w3-button">Family</a>
+      <a href="gallery.html" class="w3-bar-item w3-button">Gallery</a>
+      <a href="multimedia.html" class="w3-bar-item w3-button">Multimedia</a>
+      <a href="links.html" class="w3-bar-item w3-button">Links</a>
+      <a href="sitemap.html" class="w3-bar-item w3-button">Site Map</a>
+      <a href="search.html" class="w3-bar-item w3-button">Search</a>
+    </div>
+  </nav>
+
+  <!-- Page heading -->
+  <header class="hero">
+    <span class="float w3-xxlarge text-rose" aria-hidden="true">&#10047;</span>
+    <h1>Biodata</h1>
+    <p><i>Get to know me</i></p>
+  </header>
+
+  <main id="content" class="w3-container w3-padding-24">
+
+    <p class="w3-center">
+      <a class="pill" href="#personal">Personal details</a>
+      <a class="pill" href="#interests">Hobbies and favourites</a>
+      <a class="pill" href="#skills">Skills</a>
+      <a class="pill" href="#words">My words</a>
+    </p>
+
+    <section id="personal" class="card w3-responsive">
+      <h2>Personal Details</h2>
+      <table class="pretty">
+        <caption>Biodata of Siti Hawa Ramadhani</caption>
+        <tbody>
+          <tr><th scope="row">Full name</th><td>Siti Hawa Ramadhani</td></tr>
+          <tr><th scope="row">Nickname</th><td>Hawa</td></tr>
+          <tr><th scope="row">Date of birth</th><td>18<sup>th</sup> October 2006 (20 years old)</td></tr>
+          <tr><th scope="row">Place of birth</th><td>Ampang, Kuala Lumpur</td></tr>
+          <tr><th scope="row">Nationality</th><td>Malaysian</td></tr>
+          <tr><th scope="row">Languages</th><td>English and Malay</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <div class="w3-row-padding" id="interests">
+      <div class="w3-half">
+        <section class="card">
+          <h2>Hobbies</h2>
+          <ul class="flower">
+            <li>Singing</li>
+            <li>Cooking</li>
+            <li>Watching movies</li>
+            <li>Journaling</li>
           </ul>
-        </nav>
-        <div class="tools">
-          <input
-            type="search"
-            id="search"
-            placeholder="Search..."
-            aria-label="Search this website"
-          >
-          <button
-            class="btn light"
-            type="button"
-            id="textBtn"
-            aria-pressed="false"
-          >
-            Text only
-          </button>
-          <ul id="results"></ul>
-        </div>
+        </section>
       </div>
-    </header>
-
-    <!-- MAIN CONTENT -->
-    <main id="main">
-      <section class="center">
-        <h1>Biodata</h1>
-        <p>All about me.</p>
-      </section>
-      <p>
-        Jump to: <a href="#details">Details</a> |
-        <a href="#hobbies">Hobbies</a> | <a href="#skills">Skills</a>
-      </p>
-
-      <section id="details">
-        <h2>Personal details</h2>
-        <table>
-          <caption>
-            About Siti Hawa Ramadani
-          </caption>
-          <thead>
-            <tr>
-              <th colspan="2" scope="colgroup">Information</th>
-              <th scope="col">Details</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th rowspan="4" scope="rowgroup">Identity</th>
-              <th scope="row">Full name</th>
-              <td><b>Siti Hawa Ramadani</b></td>
-            </tr>
-            <tr>
-              <th scope="row">Nickname</th>
-              <td>Hawa</td>
-            </tr>
-            <tr>
-              <th scope="row">UiTM ID</th>
-              <td>2024276682</td>
-            </tr>
-            <tr>
-              <th scope="row">Date of birth</th>
-              <td>
-                18<sup>th</sup> October 2006 (<span id="age">20</span> years
-                old)
-              </td>
-            </tr>
-            <tr>
-              <th rowspan="3" scope="rowgroup">Background</th>
-              <th scope="row">Race / Religion</th>
-              <td>Sungai / Islam</td>
-            </tr>
-            <tr>
-              <th scope="row">Nationality</th>
-              <td>Malaysian</td>
-            </tr>
-            <tr>
-              <th scope="row">Home town</th>
-              <td>Cheras, Selangor</td>
-            </tr>
-            <tr>
-              <th rowspan="2" scope="rowgroup">Studies</th>
-              <th scope="row">Programme</th>
-              <td>Diploma in Information Science</td>
-            </tr>
-            <tr>
-              <th scope="row">Class</th>
-              <td><abbr title="Class code">JSI1105D</abbr></td>
-            </tr>
-          </tbody>
-          <tfoot>
-            <tr>
-              <td colspan="3">
-                Motto: <i>Be yourself no matter who you are</i>
-              </td>
-            </tr>
-          </tfoot>
-        </table>
-      </section>
-
-      <section class="grid grid-2">
-        <div>
-          <h2>About me</h2>
-          <p>
-            Hello!! I&rsquo;m <b>Hawa</b>. I love <u>pink</u>,
-            <mark>movies</mark> and being creative. Watching movies shows me
-            many <i>perspectives</i>, and I love cooking Malay food.
-          </p>
-          <p>Fun fact: stay hydrated, H<sub>2</sub>O is life! &#128167;</p>
-          <p><del>Perfect</del> <ins>Real</ins> is better.</p>
-          <pre>
-name    = "Hawa"
-likes   = pink, movies, singing
-studies = Information Science
-</pre>
-        </div>
-        <figure>
-          <img
-            src="images/kindergarten.jpg"
-            width="900"
-            height="1200"
-            alt="Hawa at kindergarten graduation"
-          >
-          <figcaption>Little Hawa at kindergarten graduation</figcaption>
-        </figure>
-      </section>
-
-      <section id="hobbies">
-        <h2>Hobbies</h2>
-        <div class="grid grid-3">
-          <div class="card">
-            <h3>&#127908; Singing</h3>
-            <p>
-              I grew up with my Sabahan mom, and her love for singing was passed
-              down to me.
-            </p>
-          </div>
-          <div class="card">
-            <h3>&#127871; Watching movies</h3>
-            <p>Movies let me see lots of perspectives.</p>
-          </div>
-          <div class="card">
-            <h3>&#127859; Cooking</h3>
-            <p>I love cooking, especially Malay dishes.</p>
-          </div>
-        </div>
-        <h3>Things I like</h3>
-        <ul class="hearts">
-          <li>Anything pink</li>
-          <li>Movie nights</li>
-          <li>Home-cooked food</li>
-        </ul>
-      </section>
-
-      <section id="skills" class="grid grid-2">
-        <div>
-          <h2>Skills</h2>
-          <p>Microsoft Excel</p>
-          <progress value="80" max="100"></progress>
-          <p>Microsoft Word</p>
-          <progress value="85" max="100"></progress>
-          <p>Canva</p>
-          <progress value="90" max="100"></progress>
-          <p>HTML &amp; CSS</p>
-          <progress value="70" max="100"></progress>
-        </div>
-        <div>
-          <h2>My perfect weekend</h2>
-          <ol>
-            <li>Cook a Malay breakfast.</li>
-            <li>Sing along to my playlist.</li>
-            <li>Movie marathon at night.</li>
-          </ol>
-          <h3>Strengths</h3>
-          <ul class="stars">
-            <li>Creative</li>
-            <li>Organised</li>
-            <li>Good teamwork</li>
+      <div class="w3-half">
+        <section class="card">
+          <h2>Favourites</h2>
+          <ul class="heart">
+            <li>Food: <i>Laksa Penang</i></li>
+            <li>Movie: <i>Dead Poets Society</i></li>
+            <li>Sport: Badminton</li>
+            <li>Drink: H<sub>2</sub>O is a daily must!</li>
           </ul>
-        </div>
-      </section>
-      <p><a href="#top">Back to top</a></p>
-    </main>
+        </section>
+      </div>
+    </div>
 
-    <div id="toast" role="status"></div>
+    <section id="skills" class="card">
+      <h2>Skills</h2>
+      <ol type="1">
+        <li>Microsoft Word</li>
+        <li>Microsoft Excel</li>
+        <li>Microsoft PowerPoint</li>
+      </ol>
+      <p><abbr title="Information Management">IM</abbr> students use these tools often.</p>
+    </section>
 
-    <!-- FOOTER: statement of ownership -->
-    <footer>
-      <p>
-        This website is created and owned by
-        <strong>Siti Hawa Ramadani</strong> (2024276682), Diploma in Information
-        Science, <abbr title="Universiti Teknologi MARA">UiTM</abbr>, for
-        <abbr title="Introduction to Web Content Management and Design"
-          >IMD318</abbr
-        >
-        Individual Project.
-      </p>
-      <address>
-        <a href="mailto:Sitihawaramadani11@gmail.com"
-          >Sitihawaramadani11@gmail.com</a
-        >
-        |
-        <a
-          href="https://www.instagram.com/wascalledeve"
-          target="_blank"
-          rel="noopener"
-          >@wascalledeve</a
-        >
-      </address>
-      <p>
-        <small
-          >Created: 12 November 2026 | Last updated: 12 November 2026 |
-          Information correct as of: November 2026</small
-        >
-      </p>
-    </footer>
+    <section id="words" class="card">
+      <h2>Dream and Strength</h2>
+      <ul>
+        <li><b>My dream:</b> to be a kind-hearted person and very successful in life.</li>
+        <li><b>My strength:</b> my parents.</li>
+      </ul>
+      <pre>
+      Favourite words:   "Be patient."
+      My motto:          "Be yourself always."
+      </pre>
+    </section>
 
-    <script src="js/main.js"></script>
-  </body>
+    <p class="w3-center"><a class="pill" href="#top">&#8679; Back to top</a></p>
+  </main>
+
+  <!-- Statement of ownership, authority and dates -->
+  <footer class="w3-container w3-center w3-padding-16">
+    <p><b>This website is owned and maintained by Siti Hawa Ramadhani</b> (UiTM ID: 2024276682)<br>
+      Diploma student, JSI110 (Class JSI1105D, Semester 5), Faculty of Information Science, UiTM Segamat<br>
+      IMD318 Individual Project | Lecturer: Madam Ummu Asyikin Binti Othman<br>
+      Contact: <a href="mailto:sitihawaramadhani119@gmail.com">sitihawaramadhani119@gmail.com</a></p>
+    <p>Created: 27 November 2026 | Last updated: 27 November 2026 | Information collected: 27 November 2026</p>
+    <p>&copy; 2026 Siti Hawa Ramadhani</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
 </html>
